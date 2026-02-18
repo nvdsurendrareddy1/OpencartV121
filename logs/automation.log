@@ -1,0 +1,180 @@
+2026-02-18 09:32:48 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 09:32:53 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 09:32:53 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 09:32:53 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 09:32:53 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 09:32:58 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 09:32:58 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 09:33:01 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 09:33:03 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 09:44:32 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 09:44:36 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 09:44:37 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 09:44:37 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 09:44:37 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 09:44:41 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 09:44:41 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 09:44:44 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 09:44:46 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 10:03:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 10:03:07 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 10:03:07 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 10:03:08 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 10:03:08 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 10:03:12 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 10:03:12 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 10:03:14 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 10:03:16 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 11:11:19 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 11:11:22 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 11:11:22 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 11:11:22 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 11:11:22 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 11:11:26 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 11:11:26 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 11:11:28 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 11:11:29 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 12:26:56 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 12:26:59 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 12:27:00 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 12:27:00 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 12:27:00 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 12:27:04 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 12:27:04 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 12:27:07 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 12:27:08 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 12:32:09 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 12:32:11 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 12:32:12 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 12:32:12 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 12:32:12 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 12:32:16 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 12:32:16 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 12:32:18 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 12:32:19 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 15:34:38 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 15:34:45 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 15:34:45 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 15:34:46 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 15:34:46 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 15:34:54 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 15:34:54 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 15:34:56 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 15:34:58 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 15:39:40 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 15:43:34 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 15:45:54 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 15:52:07 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 15:57:33 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 16:06:56 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 16:07:02 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 16:07:03 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 16:07:03 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 16:07:03 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 16:07:08 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 16:07:08 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 16:07:10 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 16:07:12 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 16:08:39 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 16:08:43 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 16:08:44 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 16:08:44 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 16:08:44 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 16:08:51 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 16:08:51 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 16:08:53 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 16:08:56 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 16:11:40 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 16:11:45 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 16:11:45 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 16:11:46 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 16:11:46 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 16:11:50 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 16:11:50 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 16:11:53 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 16:11:55 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 16:20:28 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grid-docker.xml
+
+2026-02-18 16:20:35 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 16:20:35 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 16:20:36 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 16:20:36 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 16:20:40 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 16:20:40 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 16:20:42 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 16:20:44 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 17:18:00 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 17:19:03 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 17:19:48 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 17:20:23 INFO  Utils:112 - [TestNG] Running:
+  C:\Users\NVDSREDDY\eclipse-workspace\OpenCartV121\grouping.xml
+
+2026-02-18 17:20:28 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 17:20:28 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 17:20:29 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 17:20:29 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 17:20:33 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 17:20:33 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 17:20:36 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 17:20:37 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 17:21:20 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 17:21:21 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 17:21:21 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 17:21:21 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 17:21:25 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 17:21:25 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 17:21:28 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 17:21:30 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 17:34:54 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 17:34:55 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 17:34:55 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 17:34:55 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 17:35:00 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 17:35:00 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 17:35:02 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 17:35:04 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****
+2026-02-18 17:41:09 INFO  TC001_AccountRegistrationTest:30 - **** Starting TC001_AccountRegistrationTest ****
+2026-02-18 17:41:09 INFO  TC001_AccountRegistrationTest:35 - **** Clicked on My Account Link ****
+2026-02-18 17:41:10 INFO  TC001_AccountRegistrationTest:37 - **** Clicked on Register Link ****
+2026-02-18 17:41:10 INFO  TC001_AccountRegistrationTest:41 - Providing Customer Details....
+2026-02-18 17:41:14 INFO  TC001_AccountRegistrationTest:56 - Validating Expected Message....
+2026-02-18 17:41:14 INFO  TC001_AccountRegistrationTest:75 - **** Finished TC001_AccountRegistrationTest ****
+2026-02-18 17:41:26 INFO  TC002_LoginTest:21 - **** Starting TC002_LoginTest ****
+2026-02-18 17:41:31 INFO  TC002_LoginTest:46 - **** Finished TC002_LoginTest ****

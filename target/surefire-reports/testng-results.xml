@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-18T17:41:05 IST" name="Master Suite" finished-at="2026-02-18T17:41:31 IST" duration-ms="26078">
+    <groups>
+      <group name="Master">
+        <method signature="TC001_AccountRegistrationTest.VERIFY_ACCOUNT_REGISTRATION()[pri:0, instance:testCases.TC001_AccountRegistrationTest@7698b7a4]" name="VERIFY_ACCOUNT_REGISTRATION" class="testCases.TC001_AccountRegistrationTest"/>
+        <method signature="TC002_LoginTest.verifyLogin()[pri:0, instance:testCases.TC002_LoginTest@3f1a9a53]" name="verifyLogin" class="testCases.TC002_LoginTest"/>
+      </group> <!-- Master -->
+      <group name="Sanity">
+        <method signature="TC002_LoginTest.verifyLogin()[pri:0, instance:testCases.TC002_LoginTest@3f1a9a53]" name="verifyLogin" class="testCases.TC002_LoginTest"/>
+      </group> <!-- Sanity -->
+      <group name="Regression">
+        <method signature="TC001_AccountRegistrationTest.VERIFY_ACCOUNT_REGISTRATION()[pri:0, instance:testCases.TC001_AccountRegistrationTest@7698b7a4]" name="VERIFY_ACCOUNT_REGISTRATION" class="testCases.TC001_AccountRegistrationTest"/>
+      </group> <!-- Regression -->
+    </groups>
+    <test started-at="2026-02-18T17:41:05 IST" name="Test" finished-at="2026-02-18T17:41:31 IST" duration-ms="26078">
+      <class name="testCases.TC002_LoginTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC002_LoginTest@3f1a9a53]" started-at="2026-02-18T17:41:15 IST" name="setup" finished-at="2026-02-18T17:41:26 IST" duration-ms="11066" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="verifyLogin()[pri:0, instance:testCases.TC002_LoginTest@3f1a9a53]" started-at="2026-02-18T17:41:26 IST" name="verifyLogin" finished-at="2026-02-18T17:41:31 IST" duration-ms="5002" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLogin -->
+        <test-method is-config="true" signature="clearContext()[pri:0, instance:testCases.TC002_LoginTest@3f1a9a53]" started-at="2026-02-18T17:41:31 IST" name="clearContext" finished-at="2026-02-18T17:41:31 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearContext -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC002_LoginTest@3f1a9a53]" started-at="2026-02-18T17:41:31 IST" name="tearDown" finished-at="2026-02-18T17:41:31 IST" duration-ms="210" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- testCases.TC002_LoginTest -->
+      <class name="testCases.TC001_AccountRegistrationTest">
+        <test-method is-config="true" signature="setup(java.lang.String,java.lang.String)[pri:0, instance:testCases.TC001_AccountRegistrationTest@7698b7a4]" started-at="2026-02-18T17:41:05 IST" name="setup" finished-at="2026-02-18T17:41:09 IST" duration-ms="3186" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Windows]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[edge]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setup -->
+        <test-method signature="VERIFY_ACCOUNT_REGISTRATION()[pri:0, instance:testCases.TC001_AccountRegistrationTest@7698b7a4]" started-at="2026-02-18T17:41:09 IST" name="VERIFY_ACCOUNT_REGISTRATION" finished-at="2026-02-18T17:41:14 IST" duration-ms="5235" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VERIFY_ACCOUNT_REGISTRATION -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:testCases.TC001_AccountRegistrationTest@7698b7a4]" started-at="2026-02-18T17:41:14 IST" name="tearDown" finished-at="2026-02-18T17:41:15 IST" duration-ms="349" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="clearContext()[pri:0, instance:testCases.TC001_AccountRegistrationTest@7698b7a4]" started-at="2026-02-18T17:41:14 IST" name="clearContext" finished-at="2026-02-18T17:41:14 IST" duration-ms="0" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- clearContext -->
+      </class> <!-- testCases.TC001_AccountRegistrationTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Master Suite -->
+</testng-results>
